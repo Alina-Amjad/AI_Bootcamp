@@ -1,0 +1,101 @@
+id,ticket,expected_category,split
+BMW-001,What is the starting retail price for the new 2026 BMW 330i sedan?,price,development
+BMW-002,Can you send me the full on-road price breakdown for the BMW X5 xDrive40i?,price,development
+BMW-003,Is there a seasonal discount or cash rebate currently offered on the BMW 5 Series?,price,development
+BMW-004,How much extra does the M Sport package add to the base price of the BMW X3?,price,development
+BMW-005,Does the quoted price for the BMW i4 eDrive40 include destination and handling fees?,price,development
+BMW-006,Can you confirm the MSRP for a brand-new BMW M340i before any dealer add-ons?,price,development
+BMW-007,Are there any corporate fleet pricing discounts available for purchasing two BMW 3 Series vehicles?,price,development
+BMW-008,What is the total out-the-door price quote for the BMW X1 in Alpine White?,price,development
+BMW-009,Why is the quoted price for the 2026 BMW 430i higher than the estimate shown on your website?,price,eval
+BMW-010,Do you offer loyalty price reductions for returning BMW owners upgrading to a new model?,price,eval
+BMW-011,What monthly installment options are available for a 60-month auto loan on a BMW X3?,installments,development
+BMW-012,How much down payment is required to keep my BMW 330i monthly payments under 600 dollars?,installments,development
+BMW-013,Can I switch my current BMW lease into a 48-month installment financing plan?,installments,development
+BMW-014,What APR interest rate do you offer for a 36-month financing plan on a new BMW 5 Series?,installments,development
+BMW-015,I missed my monthly BMW Financial Services installment due date by two days; how do I pay now?,installments,development
+BMW-016,Can I pay off my remaining BMW car loan installments early without a prepayment penalty?,installments,development
+BMW-017,How do I update my bank account details for automatic monthly installment deductions?,installments,development
+BMW-018,What is the difference in monthly installments between a 48-month and 72-month loan on the BMW X5?,installments,development
+BMW-019,Does BMW Financial offer zero-down installment plans for qualified buyers this month?,installments,eval
+BMW-020,Can you send me a breakdown of principal versus interest on my current BMW installment schedule?,installments,eval
+BMW-021,My front bumper on my 2023 BMW 330i was cracked in a parking lot; how much is an OEM replacement?,body-parts,development
+BMW-022,Do you have a replacement passenger-side wing mirror assembly in stock for a BMW X5?,body-parts,development
+BMW-023,Can I order a genuine BMW M Performance carbon fiber rear spoiler for my 430i?,body-parts,development
+BMW-024,One of my kidney grille slats broke off; can I buy just the left grille piece?,body-parts,development
+BMW-025,How long does it take to ship an unpainted front fender panel for a 2022 BMW 530i?,body-parts,development
+BMW-026,I need a replacement rear taillight housing for my BMW X1 after a minor backing bump.,body-parts,development
+BMW-027,Are OEM aluminum hood panels available for a 2021 BMW M340i?,body-parts,development
+BMW-028,Can you check part availability for a replacement windshield wiper arm and cowl cover on a BMW X3?,body-parts,development
+BMW-029,My side skirt trim came loose and got damaged; what is the part number to order a new one?,body-parts,eval
+BMW-030,Do you sell factory-painted door handles in Black Sapphire Metallic for the BMW 3 Series?,body-parts,eval
+BMW-031,Does BMW offer its own comprehensive auto insurance policy when I buy a new X5?,insurance,development
+BMW-032,How do I submit my updated insurance binder to BMW Financial Services as required by my lease?,insurance,development
+BMW-033,Will my BMW extended warranty or gap insurance cover total loss if my car is stolen?,insurance,development
+BMW-034,My insurance adjuster needs an official repair estimate from an authorized BMW collision center.,insurance,development
+BMW-035,Is gap insurance automatically included in a 36-month BMW lease agreement?,insurance,development
+BMW-036,Can I add windshield and tire protection insurance to my existing BMW coverage plan?,insurance,development
+BMW-037,Why did I receive a notice saying my insurance proof on file with BMW Financial has expired?,insurance,development
+BMW-038,Does using aftermarket body parts void my BMW factory warranty or insurance claim coverage?,insurance,development
+BMW-039,How much does BMW Tire and Wheel Protection insurance cost for a new 330i?,insurance,eval
+BMW-040,Who should my insurance company contact to send direct payment for my authorized BMW repairs?,insurance,eval
+BMW-041,My 2022 BMW 330i check engine light came on and the engine idles roughly at stoplights.,mechanical issue,development
+BMW-042,I hear a squealing noise from the front brakes every time I slow down in my BMW X5.,mechanical issue,development
+BMW-043,My BMW X3 transmission hesitates and jerks slightly when shifting between second and third gear.,mechanical issue,development
+BMW-044,The engine temperature warning popped up on my dashboard after 20 minutes of highway driving.,mechanical issue,development
+BMW-045,There is a small oil leak spotting my driveway underneath the front of my 2021 BMW 530i.,mechanical issue,development
+BMW-046,My BMW i4 steering wheel vibrates noticeably whenever I drive above 65 mph.,mechanical issue,development
+BMW-047,The air conditioning in my BMW X1 blows warm air even when set to the lowest temperature.,mechanical issue,development
+BMW-048,My 2020 BMW 330i struggles to start in the morning and makes a clicking sound before turning over.,mechanical issue,development
+BMW-049,I noticed white smoke coming from the exhaust pipe of my BMW 430i during cold starts.,mechanical issue,eval
+BMW-050,My suspension feels unusually bouncy on the rear right side of my BMW X5.,mechanical issue,eval
+BMW-051,I want to sell my 2021 BMW 330i to your dealership; how do I schedule an appraisal?,selling,development
+BMW-052,Can I trade in my current 2019 BMW X3 toward the purchase of a new BMW X5?,selling,development
+BMW-053,What documents do I need to bring when selling my paid-off BMW 530i to your center?,selling,development
+BMW-054,How long is an online instant cash offer valid for selling my BMW to your dealership?,selling,development
+BMW-055,Will you still buy my 2022 BMW X1 if I still have an active loan balance remaining on it?,selling,development
+BMW-056,Does minor curb rash on the wheels reduce the trade-in valuation when selling my BMW?,selling,development
+BMW-057,"Can someone come to inspect and buy my BMW M340i at my home, or must I bring it in?",selling,development
+BMW-058,How quickly do I receive payment after accepting an offer to sell my BMW to your showroom?,selling,development
+BMW-059,Is it possible to trade in two older vehicles toward one new BMW 430i?,selling,eval
+BMW-060,Can I get a preliminary trade-in value estimate for my 2020 BMW X5 using my VIN?,selling,eval
+BMW-061,How much sales tax will be added when registering a new BMW 330i in my state?,taxes,development
+BMW-062,Are electric models like the BMW i4 eligible for any federal or state EV tax credits?,taxes,development
+BMW-063,How is annual vehicle property tax calculated on a leased BMW X5?,taxes,development
+BMW-064,Do I pay sales tax on the full vehicle price or only the difference after my trade-in?,taxes,development
+BMW-065,Can you provide a tax invoice showing the VAT breakdown for my company-purchased BMW 530i?,taxes,development
+BMW-066,Are registration fees and title taxes included in my monthly lease payment?,taxes,development
+BMW-067,What luxury vehicle tax applies to purchasing a BMW M4 above the threshold price?,taxes,development
+BMW-068,"If I buy a BMW out of state, do I pay sales tax at your dealership or when I register at home?",taxes,development
+BMW-069,Where can I download my annual tax statement for business mileage and lease deductions?,taxes,eval
+BMW-070,Are documentation fees subject to state sales tax on a new BMW purchase?,taxes,eval
+BMW-071,Does the 2026 BMW 330i come standard with wireless Apple CarPlay and Android Auto?,features,development
+BMW-072,How do I activate the heated steering wheel and remote engine start via the My BMW app?,features,development
+BMW-073,Can you explain how the Driving Assistance Professional highway hands-free feature works on the X5?,features,development
+BMW-074,Does the BMW i4 eDrive40 include a heat pump and ventilated front seats as standard?,features,development
+BMW-075,How do I set up the Digital Key Plus on my iPhone to unlock my new BMW 5 Series?,features,development
+BMW-076,What is the difference between the standard sound system and the Harman Kardon upgrade in the X3?,features,development
+BMW-077,Does the 2026 BMW X1 have a panoramic sunroof and hands-free power tailgate?,features,development
+BMW-078,How do I customize the ambient interior lighting colors in iDrive 8.5?,features,development
+BMW-079,Is adaptive air suspension available as an option on the BMW X5 xDrive40i?,features,eval
+BMW-080,Can the Parking Assistant Plus system automatically parallel park my BMW 330i?,features,eval
+BMW-081,"What certified pre-owned BMW X3 SUVs under 30,000 miles do you currently have on the lot?",used cars,development
+BMW-082,Does a BMW Certified Pre-Owned 330i include an extra one-year unlimited-mileage warranty?,used cars,development
+BMW-083,Can I view the CARFAX vehicle history report for the used 2022 BMW 530i listed on your site?,used cars,development
+BMW-084,What multi-point inspection checks are performed before a used BMW is certified?,used cars,development
+BMW-085,Do you have any pre-owned BMW X5 models from 2022 or 2023 in stock with third-row seating?,used cars,development
+BMW-086,Can I reserve a used BMW M340i with a refundable deposit until I visit this weekend?,used cars,development
+BMW-087,Are interest rates higher on certified pre-owned BMWs compared to brand-new models?,used cars,development
+BMW-088,Do your used BMW vehicles come with two key fobs and updated navigation maps?,used cars,development
+BMW-089,Can I arrange a test drive for two different pre-owned BMW 430i coupes tomorrow afternoon?,used cars,eval
+BMW-090,Is there a return or exchange window if I am not satisfied with a used BMW after delivery?,used cars,eval
+BMW-091,What are your showroom and service department opening hours on Saturdays?,others,development
+BMW-092,Where is the nearest authorized BMW dealership and service center located downtown?,others,development
+BMW-093,How can I apply for a summer service technician internship at your BMW facility?,others,development
+BMW-094,Can I book a complimentary shuttle ride while my car is being serviced next week?,others,development
+BMW-095,Who do I contact to request BMW sponsorship for a local charity golf tournament?,others,development
+BMW-096,I lost my physical owner's manual; where can I download a PDF copy for my 2021 BMW?,others,development
+BMW-097,How do I update my home mailing address and phone number in my BMW customer profile?,others,development
+BMW-098,"Do you sell official BMW lifestyle apparel, keychains, and mugs at the showroom boutique?",others,development
+BMW-099,I had a wonderful experience with my service advisor yesterday and want to leave positive feedback.,others,eval
+BMW-100,Can I schedule a general test drive event for our local automotive club next month?,others,eval

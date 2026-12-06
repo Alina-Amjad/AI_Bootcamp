@@ -1,0 +1,72 @@
+BMW HELP-DESK TICKET CLASSIFICATION
+EVALUATION RESULTS(Mock Mode)
+
+Evaluation dataset
+- Number of categories: 10
+- Number of evaluation tickets: 20
+
+1. KEYWORD BASELINE CONFUSION MATRIX
+
+Rows represent actual categories and columns represent predicted categories.
+Category order:
+price, installments, body-parts, insurance, mechanical issue,
+selling, taxes, features, used cars, others
+
+[[2 0 0 0 0 0 0 0 0 0]
+ [0 2 0 0 0 0 0 0 0 0]
+ [0 0 1 0 0 0 0 0 0 1]
+ [0 0 0 2 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 2]
+ [0 0 0 0 0 1 0 0 0 1]
+ [0 0 0 0 0 0 2 0 0 0]
+ [0 0 0 0 0 0 0 0 0 2]
+ [0 0 0 0 0 0 0 0 1 1]
+ [0 0 0 0 0 0 0 0 0 2]]
+
+Correct predictions: 13
+Accuracy: 65%
+
+2. V2 CLASSIFICATION CONFUSION MATRIX
+
+Rows represent actual categories and columns represent predicted categories.
+Category order:
+price, installments, body-parts, insurance, mechanical issue,
+selling, taxes, features, used cars, others
+
+[[2 0 0 0 0 0 0 0 0 0]
+ [0 2 0 0 0 0 0 0 0 0]
+ [0 0 1 0 0 1 0 0 0 0]
+ [0 0 0 2 0 0 0 0 0 0]
+ [0 0 0 0 1 0 0 0 0 1]
+ [0 0 0 0 0 2 0 0 0 0]
+ [0 0 0 0 0 0 2 0 0 0]
+ [0 0 0 0 0 0 0 1 0 1]
+ [0 0 0 0 0 0 0 0 2 0]
+ [0 0 0 0 1 0 0 0 0 1]]
+
+V2 correct predictions: 16
+V2 accuracy: 80%
+
+3.TF-IDF Similarity Evaluation
+
+TF-IDF top-1 accuracy on eval: 0.45
+
+4. SUMMARY CHECK RESULTS
+
+Version    Safety check    Category correct
+v1         1.00                 0.80
+v2         1.00                 0.80
+
+Both versions correctly classified 80% of the evaluation tickets,
+according to the evaluation results.
+
+5. OBSERVATIONS
+
+- The keyword baseline achieved 65% accuracy.
+- The V2 confusion matrix achieved 80% accuracy.
+- The V2 result is 15 percentage points higher than the keyword baseline.
+- The keyword baseline confused some body-parts, mechanical issue,
+  selling, features and used cars tickets with other categories.
+- In the V2 matrix, most errors occurred in body-parts, mechanical issue,
+  features and others.
+- The safety-check score is 100% for both versions.
