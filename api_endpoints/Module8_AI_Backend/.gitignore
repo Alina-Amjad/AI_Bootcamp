@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+_pycache_/
+*.py[cod]
+.pytest_cache/
+.idea/
+data/app.db
