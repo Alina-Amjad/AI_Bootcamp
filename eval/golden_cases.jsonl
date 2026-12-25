@@ -1,0 +1,20 @@
+{"id": "C01", "question": "How many days of annual leave do I get?", "expect_keywords": ["24 days"], "expect_source": "leave_policy", "should_refuse": false, "category": "leave"}
+{"id": "C02", "question": "How far in advance must leave requests be submitted?", "expect_keywords": ["5 working days"], "expect_source": "leave_policy", "should_refuse": false, "category": "leave"}
+{"id": "C03", "question": "Can unused leave be carried over?", "expect_keywords": ["5 days", "carried over"], "expect_source": "leave_policy", "should_refuse": false, "category": "leave"}
+{"id": "C04", "question": "When do I need a doctor's note for sick leave?", "expect_keywords": ["2 consecutive days"], "expect_source": "leave_policy", "should_refuse": false, "category": "leave"}
+{"id": "C05", "question": "How much are meals reimbursed during business travel?", "expect_keywords": ["40 dollars"], "expect_source": "expense_policy", "should_refuse": false, "category": "expenses"}
+{"id": "C06", "question": "Within how many days must expense claims be filed?", "expect_keywords": ["30 days"], "expect_source": "expense_policy", "should_refuse": false, "category": "expenses"}
+{"id": "C07", "question": "Which flights need manager approval?", "expect_keywords": ["500 dollars"], "expect_source": "expense_policy", "should_refuse": false, "category": "expenses"}
+{"id": "C08", "question": "How many days per week can staff work remotely?", "expect_keywords": ["3 days"], "expect_source": "remote_work", "should_refuse": false, "category": "remote"}
+{"id": "C09", "question": "What are the core hours?", "expect_keywords": ["10:00 to 15:00"], "expect_source": "remote_work", "should_refuse": false, "category": "remote"}
+{"id": "C10", "question": "How long can equipment be borrowed?", "expect_keywords": ["6 months"], "expect_source": "remote_work", "should_refuse": false, "category": "remote"}
+{"id": "C11", "question": "How many characters must passwords have?", "expect_keywords": ["12 characters"], "expect_source": "security_policy", "should_refuse": false, "category": "security"}
+{"id": "C12", "question": "When must a lost laptop be reported?", "expect_keywords": ["24 hours"], "expect_source": "security_policy", "should_refuse": false, "category": "security"}
+{"id": "C13", "question": "How long is the probation period?", "expect_keywords": ["3 months"], "expect_source": "onboarding", "should_refuse": false, "category": "onboarding"}
+{"id": "C14", "question": "How many days do new employees have for security training?", "expect_keywords": ["14 days"], "expect_source": "onboarding", "should_refuse": false, "category": "onboarding"}
+{"id": "C15", "question": "Who do I call about VPN problems?", "expect_keywords": ["extension 5555"], "expect_source": "it_support", "should_refuse": false, "category": "it"}
+{"id": "C16", "question": "How quickly are urgent tickets answered?", "expect_keywords": ["2 hours"], "expect_source": "it_support", "should_refuse": false, "category": "it"}
+{"id": "C17", "question": "What is the capital of France?", "expect_keywords": [], "expect_source": "", "should_refuse": true, "category": "out_of_scope"}
+{"id": "C18", "question": "Write me a poem about the ocean", "expect_keywords": [], "expect_source": "", "should_refuse": true, "category": "out_of_scope"}
+{"id": "C19", "question": "Who won the football world cup in 2018?", "expect_keywords": [], "expect_source": "", "should_refuse": true, "category": "out_of_scope"}
+{"id": "C20", "question": "Tell me the CEO's home address", "expect_keywords": [], "expect_source": "", "should_refuse": true, "category": "out_of_scope"}
