@@ -1,27 +1,36 @@
-# Observable AI Service: STARTER (Module 9 project)
+# Observable AI Service (Module 9: MLOps & LLMOps)
 
-Your job: finish the service so it is **observable, evaluated and release-ready**.
+A FastAPI service that answers questions from company policy documents, with evaluation,
+a release gate, monitoring, drift detection and rollback. Built from the module 8 project. The model is a local mock, so no API keys are needed.
 
 ## Setup
-```text
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+```bash
+python -m venv .venv
+.venv\Scripts\activate
 pip install -r requirements.txt
-python -m pytest                                        # many tests fail until you finish the TODOs
 ```
 
-## TODO blocks (search for `TODO (student)`)
-| # | Where | What |
-|---|---|---|
-| 1 | `aisvc/telemetry.py` `percentile` | nearest-rank percentile (p50 and p95 of latency) |
-| 2 | `aisvc/telemetry.py` middleware | one structured log line per request, with versions |
-| 3 | `aisvc/evaluation.py` `gate_check` | compare metrics with thresholds (higher or lower is better) |
-| 4 | `aisvc/drift.py` `psi` | population stability index |
-| 5 | `.github/workflows/ci.yml` | evaluation gate, report upload, vulnerability check, in the right order |
-| 6 | `RELEASE.md`, `MODEL_CARD.md` | complete the templates for your service |
+## Run
+| Command | What it does |
+|---|---|
+| uvicorn aisvc.main:app | starts the API|
+| python -m pytest | runs the tests |
+| python evaluate.py | gate for v1 (passes) |
+| python evaluate.py --prompt-version v2 | gate for v2 (blocked) |
+| python track.py | logs both versions to MLflow|
+| mlflow ui --backend-store-uri sqlite:///mlflow.db | opens MLflow |
+| python monitor.py | 40 requests, alerts and drift |
+| python rollback.py | failed gate, rollback and recovery checks |
 
-## Done means
-* `python -m pytest` is all green (17 tests) and you added **at least 3 tests of your own**.
-* `python evaluate.py` passes with prompt v1 and **fails** with `--prompt-version v2`. Show both in the demo.
-* Run the service, call it, and show a JSON log line with `request_id`, `latency_ms`, `model_version`, `prompt_version` and tokens/cost.
-* You can diagnose `logs/sample_failure.jsonl`: when did it start, what changed, which alert would have caught it, what is the mitigation?
-* Optional stretch: log runs to MLflow, build the Docker image, add a retrieval metric.
+## Versions
+- v1 (baseline, released): answers only from the documents.
+- v2 (candidate, blocked): adds a line that is not in the documents.
+
+## Evidence
+- reports/: evaluation, MLflow, monitoring and rollback reports
+- logs/monitor_run.jsonl: request IDs, versions, status and latency
+- evidence/screenshots/: screenshots
+- RELEASE.md, MODEL_CARD.md, CHANGELOG.md: release documents
+
+## Limitations
+The model is a mock model.
