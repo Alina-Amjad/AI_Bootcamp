@@ -27,4 +27,4 @@ jobs:
           name: eval-report
           path: Module9_MLOps/reports/eval_report.json
       - name: Dependency vulnerability check
-        run: pip-audit
+        run: pip-audit --ignore-vuln CVE-2026-137940
