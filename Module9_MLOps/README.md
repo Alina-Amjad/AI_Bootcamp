@@ -29,7 +29,7 @@ pip install -r requirements.txt
 ## Evidence
 - reports/: evaluation, MLflow, monitoring and rollback reports
 - logs/monitor_run.jsonl: request IDs, versions, status and latency
-- evidence/screenshots/: screenshots
+- screenshots/: screenshots
 - RELEASE.md, MODEL_CARD.md, CHANGELOG.md: release documents
 
 ## Limitations
