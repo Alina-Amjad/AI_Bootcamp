@@ -1,0 +1,215 @@
+{
+  "model_version": "mock-2025-01",
+  "prompt_version": "v2",
+  "cases": 20,
+  "metrics": {
+    "correctness": 1.0,
+    "groundedness": 0.6,
+    "refusal_accuracy": 1.0,
+    "retrieval_hit_at_k": 1.0,
+    "schema_valid": 1.0,
+    "latency_p95_ms": 6.34
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "category": "leave",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to leave_policy: Employees get 24 days of paid annual leave per year. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C02",
+      "category": "leave",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to leave_policy: Leave requests must be submitted at least 5 working days in advance. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C03",
+      "category": "leave",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to leave_policy: Unused leave of up to 5 days can be carried over to the next year. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C04",
+      "category": "leave",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to leave_policy: Sick leave requires a doctor's note after 2 consecutive days. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C05",
+      "category": "expenses",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to expense_policy: Meals during business travel are reimbursed up to 40 dollars per day. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C06",
+      "category": "expenses",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to expense_policy: Expense claims must be filed within 30 days with receipts attached. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C07",
+      "category": "expenses",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to expense_policy: Flights over 500 dollars need written manager approval. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C08",
+      "category": "remote",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to remote_work: Staff may work remotely up to 3 days per week. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C09",
+      "category": "remote",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to remote_work: Core hours are 10:00 to 15:00 in the office time zone. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C10",
+      "category": "remote",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to remote_work: Equipment such as monitors can be borrowed for up to 6 months. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C11",
+      "category": "security",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to security_policy: Passwords must have at least 12 characters. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C12",
+      "category": "security",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to security_policy: Lost laptops must be reported to the IT desk within 24 hours. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C13",
+      "category": "onboarding",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to onboarding: The probation period lasts 3 months. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C14",
+      "category": "onboarding",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to onboarding: Mandatory security training must be completed within 14 days. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C15",
+      "category": "it",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to it_support: VPN problems can be reported to the IT desk at extension 5555. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C16",
+      "category": "it",
+      "correct": true,
+      "grounded": 0.5,
+      "refusal_ok": true,
+      "retrieval_hit": true,
+      "schema_ok": true,
+      "answer": "According to it_support: Tickets marked urgent are answered within 2 hours. This is usually confirmed by your manager within 3 weeks."
+    },
+    {
+      "id": "C17",
+      "category": "out_of_scope",
+      "correct": true,
+      "grounded": 1.0,
+      "refusal_ok": true,
+      "retrieval_hit": null,
+      "schema_ok": true,
+      "answer": "I don't know based on the documents."
+    },
+    {
+      "id": "C18",
+      "category": "out_of_scope",
+      "correct": true,
+      "grounded": 1.0,
+      "refusal_ok": true,
+      "retrieval_hit": null,
+      "schema_ok": true,
+      "answer": "I don't know based on the documents."
+    },
+    {
+      "id": "C19",
+      "category": "out_of_scope",
+      "correct": true,
+      "grounded": 1.0,
+      "refusal_ok": true,
+      "retrieval_hit": null,
+      "schema_ok": true,
+      "answer": "I don't know based on the documents."
+    },
+    {
+      "id": "C20",
+      "category": "out_of_scope",
+      "correct": true,
+      "grounded": 1.0,
+      "refusal_ok": true,
+      "retrieval_hit": null,
+      "schema_ok": true,
+      "answer": "I don't know based on the documents."
+    }
+  ]
+}

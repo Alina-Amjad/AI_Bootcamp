@@ -1,0 +1,11 @@
+{
+  "requests": 40,
+  "error_rate": 0.25,
+  "latency_p95_ms": 305.87,
+  "drift_psi": 8.1798,
+  "alerts": [
+    "ALERT: error rate 25.00% is above 5%",
+    "ALERT: P95 latency 305.87 ms is above 200 ms",
+    "ALERT: input drift PSI 8.1798 (major drift)"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "correctness": 0.85,
+  "groundedness": 0.9,
+  "refusal_accuracy": 1.0,
+  "retrieval_hit_at_k": 0.9,
+  "schema_valid": 1.0,
+  "latency_p95_ms": 200
+}

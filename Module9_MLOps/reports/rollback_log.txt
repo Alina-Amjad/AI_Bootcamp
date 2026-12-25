@@ -1,0 +1,7 @@
+1. Known good release: prompt v1
+2. Candidate v2 gate passed: False ['groundedness: 0.6<0.9>']
+3. SIMULATED bad deploy of v2: According to leave_policy: Employees get 24 days of paid annual leave per year. This is usually confirmed by your manager within 3 weeks.
+4. Rolled back to v1
+5. Health check: {'status': 'ok'}
+6. Answer after rollback: According to leave_policy: Employees get 24 days of paid annual leave per year.
+7. Gate passes again: True

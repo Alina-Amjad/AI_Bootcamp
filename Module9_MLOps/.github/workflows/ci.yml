@@ -1,0 +1,57 @@
+# CI for the Observable AI Service. Runs on every push and pull request.
+# Order matters: cheap checks first, the evaluation gate before anything is built or released.
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]          # a tag like v1.2.0 starts a release
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt ruff pip-audit
+
+      - name: Lint
+        run: ruff check aisvc evaluate.py
+
+      - name: Run unit and API tests
+        run: python -m pytest
+
+      - name: Evaluation gate
+        run: python evaluate.py --out reports/eval_report.json
+
+      - name: Upload evaluation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+            name: eval-report
+            path: reports/eval_report.json
+      - name: Dependency vulnerability check
+        run: pip-audit
+
+
+      - name: Build image
+        run: docker build -t observable-ai-service:${{ github.sha }} .
+
+  release:
+    needs: quality                        # only runs when every quality step passed
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Tag and push image (registry login uses repository secrets, never the code)
+        run: echo "docker login with secrets.REGISTRY_USER / secrets.REGISTRY_TOKEN, then docker push ghcr.io/OWNER/observable-ai-service:${GITHUB_REF_NAME}"
